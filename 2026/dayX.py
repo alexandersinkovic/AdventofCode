@@ -1,6 +1,6 @@
 from aocd import get_data
 
-DATA = get_data(day=X, year=2025)
+DATA = get_data(day=10, year=2026)
 #DATA = open('dayX.input').read()
 INPUT = DATA.splitlines()
 

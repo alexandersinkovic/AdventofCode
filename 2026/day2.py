@@ -1,5 +1,4 @@
 from aocd import get_data
-import aoc_utils as au
 
 DATA = get_data(day=2, year=2026)
 #DATA = open('day2.input').read()
@@ -24,6 +23,5 @@ def p2():
     
 
 #p1()
-#1990 too low
 
 p2()
